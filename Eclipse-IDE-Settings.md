@@ -67,8 +67,8 @@ Therefore every developers MUST set the following manually (**bold settings are 
   * [x] Additional actions
 3. Select "Configure" and configure following settings:
   * Code Organizing :
-    * [x] **Remove trailing whitespace: (x) Ignore empty lines**
-    * [ ] **Correct indentation   (IMPORTANT: DO NEVER select this!!!)**
+    * [x] **Remove trailing whitespace: ( ) Ignore empty lines (do not select this! cause intelliJ does not ignore them) **
+    * [ ] **Correct indentation (IMPORTANT: DO NEVER select this!!!)**
     * [ ] **Sort members (DO NEVER select this!)**
   * Code Style:
     * [x] Use blocks in if/while/gfor/do: (x) always
